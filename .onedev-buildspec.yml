@@ -1,0 +1,20 @@
+version: 43
+jobs:
+- name: GitHub Mirror
+  steps:
+  - type: PushRepository
+    name: Push to GitHub
+    remoteUrl: https://github.com/tdt-thedevteam/od-amartin-dotfiles
+    # noinspection SpellCheckingInspection
+    userName: tdt-amartin
+    passwordSecret: github-mirror-classic-token
+    force: false
+    condition: SUCCESSFUL
+    optional: false
+  triggers:
+  - type: BranchUpdateTrigger
+    userMatch: anyone
+  retryCondition: never
+  maxRetries: 3
+  retryDelay: 30
+  timeout: 14400

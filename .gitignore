@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE Settings
+.idea
+
+# containers
+container_data
+
+# raw_html files
+NiceAdmin
+
+# macOS
+.DS_Store
+
+# settings
+.env
+alembic.ini
+
+# data dirs
+data
+
+# logs
+raw_logs.*
+json_logs.*
