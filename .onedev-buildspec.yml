@@ -4,7 +4,7 @@ jobs:
   steps:
   - type: PushRepository
     name: Push to GitHub
-    remoteUrl: https://github.com/tdt-thedevteam/od-amartin-dotfiles
+    remoteUrl: https://github.com/tdt-amartin/od-amartin-dotfiles
     # noinspection SpellCheckingInspection
     userName: tdt-amartin
     passwordSecret: github-mirror-classic-token
